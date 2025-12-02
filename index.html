@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Labs 7 & 8: Spiral Days</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Centers content and sets max width -->
+      <h1>Labs 7 & 8: Spiral Days</h1>
+      <p>
+        Data based on Google’s
+        <a href="https://health.google.com/covid-19/open-data/raw-data">
+          COVID-19 Open Data Repository </a
+        >.
+      </p>
+
+      <p>
+        We use the USA column in Epidemiology.csv and replace missing values (NA) with 0.
+        The spiral’s height and color both represent the number of new confirmed
+        COVID-19 cases per day. Darker reds indicate higher daily counts. This
+        visualization highlights the cyclical nature of pandemic waves across
+        multiple years, showing clear peaks during winter months and declines
+        during summer.
+      </p>
+      <div id="vis"></div>
+      <!--  Will hold our visualization (SVG) -->
+    </div>
+
+    <!-- Load D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/d3-simple-slider"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
